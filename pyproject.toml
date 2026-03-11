@@ -1,0 +1,11 @@
+[project]
+name = "totext"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ctranslate2==4.7.1",
+    "faster-whisper>=1.2.1",
+    "moviepy>=2.2.1",
+]
