@@ -4,7 +4,7 @@ from convert import video_to_mp3
 model_size = "small.en"
 
 try:
-    raise Exception("Failed CUDA")  # Simulate CUDA unavailable for testing 
+    # raise Exception("Failed CUDA")  # Simulate CUDA unavailable for testing 
     # Run on GPU with FP16
     model = WhisperModel(model_size, device="cuda", compute_type="float16")
     print("Running on GPU (CUDA)")
