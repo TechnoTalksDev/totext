@@ -1,6 +1,13 @@
-# ToText
+```                                
+  ▄▄▄▄▄▄▄    ▄▄▄▄▄▄▄                
+ █▀▀██▀▀▀▀  █▀▀██▀▀▀▀            █▄ 
+    ██         ██               ▄██▄
+    ██   ▄███▄ ██   ▄█▀█▄▀██ ██▀ ██ 
+    ██   ██ ██ ██   ██▄█▀  ███   ██ 
+    ▀██▄▄▀███▀ ▀██▄▄▀█▄▄▄▄██ ██▄▄██                                 
+```  
 
-ToText converts a video or MP3 file into plain text using Faster-Whisper.
+Convert video or audio files into plain text using Faster-Whisper.
 
 ## What it does
 
@@ -57,7 +64,7 @@ When prompted, enter the path to your input file.
 Example:
 
 ```text
-Enter the path to the video file: input/sample.mp4
+Enter the path to the video file: sample.mp4
 ```
 
 Output file:
