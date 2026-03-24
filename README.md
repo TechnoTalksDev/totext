@@ -7,7 +7,7 @@
     ▀██▄▄▀███▀ ▀██▄▄▀█▄▄▄▄██ ██▄▄██                                 
 ```  
 
-Convert video or audio files into plain text using Faster-Whisper.
+Convert video or audio files into plain text using Faster-Whisper with one simple python script.
 
 ## What it does
 
