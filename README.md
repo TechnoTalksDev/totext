@@ -67,6 +67,8 @@ Example:
 Enter the path to the video file: sample.mp4
 ```
 
+You can also use absolute Windows paths, relative paths, or slash-separated paths like `C:/Users/name/video.mp4`.
+
 Output file:
 
 ```text

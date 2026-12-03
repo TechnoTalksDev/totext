@@ -91,17 +91,18 @@ if __name__ == "__main__":
 """)
     print("Loading model...", end=" ")
     model, device_mode = load_model(prefer_cuda=True)
-    input_file = "input/" + input(
-        "Enter the path to the video/audio file (in input/): "
-    )
-    input_name = input_file.split("/")[-1].split(".")[0]
+    input_path = Path(
+        input("Enter the path to the video/audio file: ").strip()
+    ).expanduser()
+    input_file = str(input_path)
+    input_name = input_path.stem
     audio_file = ""
-    if input_file.endswith((".mp4", ".avi", ".mkv", ".mov")):
+    if input_path.suffix.lower() in {".mp4", ".avi", ".mkv", ".mov"}:
         print("Extracting audio from video...")
         audio_file = "input/audio.mp3"
         video_to_mp3(input_file, audio_file)
         print(f"Audio extracted and saved as {audio_file}")
-    elif input_file.endswith(".mp3"):
+    elif input_path.suffix.lower() == ".mp3":
         audio_file = input_file
     else:
         print(
